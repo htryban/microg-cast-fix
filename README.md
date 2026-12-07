@@ -68,4 +68,15 @@ creates `signing.keystore`. Keep that keystore so updates install in place.
 
 ## License
 
-MIT
+Copyright (C) 2026 Henry Tryban
+
+microG Cast Fix is free software: you can redistribute it and/or modify it under the terms of the
+[GNU General Public License, version 3](LICENSE). Anyone who shares this module or a version of it
+must share its full source under the same license. Versions before this license change (commit
+`3f5ca69` and earlier) were released under the MIT License.
+
+### Name
+
+The license covers the code, not the microG Cast Fix name. Use it only to refer to this module or
+in unmodified builds of it. If you publish a modified version, give it a different name and
+application ID so it isn't mistaken for this module.
